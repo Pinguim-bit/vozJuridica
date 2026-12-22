@@ -1,0 +1,6 @@
+{
+  "name": "VozJurídica - Leis e Documentos em Áudio",
+  "description": "Converta leis, decretos e documentos jurídicos em áudio falado em português do Brasil com narração natural para escutar enquanto faz outras tarefas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
